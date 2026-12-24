@@ -395,7 +395,7 @@ export default function LoginPage() {
         )}
 
         <p className="text-center text-sm text-text-secondary mt-8">
-          Made with 💖 by your mess & canteen secretary
+          Made with 💖 by Mess & canteen secretary, Hall XII
         </p>
         <p className="text-center text-sm text-text-secondary mt-8">
           UTKARSH AMAN
